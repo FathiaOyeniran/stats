@@ -1,0 +1,112 @@
+/* PAGE */
+.body {
+  background-color: rgb(9, 9, 26);
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD */
+.div1 {
+  max-width: 1000px;
+  width: 90%;
+  background: rgb(23, 23, 44);
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  flex: 1;
+}
+
+.t1 {
+  color: white;
+  font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: rgb(43, 43, 168);
+}
+
+.t2 {
+  color: #cfcfe6;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.stats h2 {
+  color: white;
+  margin: 0;
+}
+
+.stats span {
+  font-size: 12px;
+  color: #cfcfe6;
+  letter-spacing: 1px;
+}
+
+/* IMAGE */
+.img-box {
+  position: relative;
+  width: 50%;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* PURPLE OVERLAY */
+.img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(95, 35, 145, 0.55);
+  pointer-events: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  .div1 {
+    flex-direction: column-reverse;
+  }
+
+  .img-box {
+    width: 100%;
+    height: 240px;
+  }
+
+  .left {
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+}
